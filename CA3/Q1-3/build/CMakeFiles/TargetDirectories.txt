@@ -1,0 +1,3 @@
+/home/vboxuser/Desktop/pp/ca2/build/CMakeFiles/sobel_edge_detection.dir
+/home/vboxuser/Desktop/pp/ca2/build/CMakeFiles/edit_cache.dir
+/home/vboxuser/Desktop/pp/ca2/build/CMakeFiles/rebuild_cache.dir
